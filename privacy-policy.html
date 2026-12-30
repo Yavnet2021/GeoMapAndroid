@@ -70,7 +70,7 @@
       <p class="meta">
         App: GeoMapers (package name <code>com.yavnet.geomap</code>)<br>
         Operator: YAVNET<br>
-        Effective date: 19 September 2026
+        Effective date: 30 December 2026
       </p>
     </header>
 
@@ -125,8 +125,8 @@
       <p>
         With your permission, GeoMap uses precise GPS (and approximate location) to show your
         position, record tracks, navigate, stamp GPS on photos, and share a live location.
-        Tracking and live sharing can continue in the background while a foreground notification
-        is shown, including when the app is not on screen.
+        Tracking and live sharing can continue while a foreground notification is showing,
+        including when the map is not on screen. GeoMapers does not use Android’s background-location permission.
       </p>
       <p>
         Location is stored on your device (for example in GPX tracks and saved features).
@@ -202,8 +202,9 @@
         </li>
         <li>
           <strong>Map tiles.</strong> When you view an online basemap, tile requests go to
-          OpenStreetMap, Google tile servers, or GitHub (Topo Cambodia / JICA 100K imagery),
-          depending on the layer you select. Your viewport area is implied by the tiles requested.
+          OpenStreetMap, OpenTopoMap, Esri, NASA, or GitHub (Topo Cambodia / JICA 100K imagery),
+          depending on the layer you select. GeoMapers does not request Google map tiles.
+          Your viewport area is implied by the tiles requested.
         </li>
         <li>
           <strong>Remote file import.</strong> If you open a web URL or a built-in earthquake feed,
@@ -226,7 +227,7 @@
 
       <h2>5. Permissions</h2>
       <ul>
-        <li><strong>Location (precise, approximate, and background)</strong> — my location, GPS tracks, navigation, live share.</li>
+        <li><strong>Location (precise and approximate)</strong> — my location, GPS tracks, navigation, and live share, including while a foreground notification is showing.</li>
         <li><strong>Camera</strong> — optional photo capture for conversion / coordinate tables and pin photos.</li>
         <li><strong>Photo picker / files</strong> — attach or convert a photo you choose in the system photo picker (no broad gallery access); import maps and overlays via the system file picker; optionally read GPS in photo metadata.</li>
         <li><strong>Internet / network state</strong> — map tiles, search, routing, elevation, registration, live share.</li>
@@ -239,7 +240,7 @@
         <li>Map files, tracks, settings, and the local account profile are stored on your device (and, if you use it, under Documents/GeoMap).</li>
         <li>Android Backup / device transfer may include app files and settings, including the local password hash.</li>
         <li>Map tiles you download remain in the on-device tile cache until you clear the cache or uninstall the app.</li>
-        <li>Live-location sessions exist on jsonblob.com only while sharing is active and the session remains available there.</li>
+        <li>When live sharing stops, GeoMapers deletes the session from jsonblob.com. If the device is offline at that moment, the last shared position can remain there until you next open GeoMapers with an internet connection.</li>
         <li>Registration emails and any spreadsheet copies we keep are retained so we can recognize free-account users and respond to support requests. You may ask us to delete that copy (see section 8).</li>
       </ul>
 
@@ -301,7 +302,7 @@
       <p class="meta">
         កម្មវិធី៖ GeoMapers (ឈ្មោះកញ្ចប់ <code>com.yavnet.geomap</code>)<br>
         អ្នកដំណើរការ៖ YAVNET<br>
-        ថ្ងៃមានប្រសិទ្ធភាព៖ ២៥ សីហា ២០២៦
+        ថ្ងៃមានប្រសិទ្ធភាព៖ ៣០ ធ្នូ ២០២៦
       </p>
       <p>
         គោលការណ៍នេះពន្យល់ពីរបៀបដែល <strong>YAVNET</strong> ប្រមូល ប្រើប្រាស់ រក្សាទុក និងចែករំលែក
@@ -332,7 +333,7 @@
       <h3>២.២ ទីតាំង</h3>
       <p>
         បើអ្នកអនុញ្ញាត GeoMap ប្រើ GPS ដើម្បីបង្ហាញទីតាំង កត់ត្រាផ្លូវ រុករក ដាក់ GPS លើរូបថត និងចែករំលែកទីតាំងផ្ទាល់។
-        ការតាមដាន និងការចែករំលែកផ្ទាល់អាចបន្តនៅផ្ទៃខាងក្រោយ ពេលមានការជូនដំណឹងកំពុងដំណើរការ។
+        ការតាមដាន និងការចែករំលែកផ្ទាល់អាចបន្តពេលមានការជូនដំណឹងផ្ទៃមុខកំពុងបង្ហាញ រួមទាំងពេលផែនទីមិននៅលើអេក្រង់។ GeoMapers មិនប្រើសិទ្ធិទីតាំងផ្ទៃខាងក្រោយរបស់ Android ទេ។
         ទីតាំងចេញពីឧបករណ៍តែពេលអ្នកបើកមុខងារដែលត្រូវការវា (ផ្នែក ៤)។
       </p>
       <h3>២.៣ រូបថត កាមេរ៉ា និងឯកសារ</h3>
@@ -358,19 +359,19 @@
         <li><strong>ស្វែងរកទីកន្លែង។</strong> អត្ថបទស្វែងរកទៅ OpenStreetMap Nominatim។</li>
         <li><strong>ទិសដៅបើកបរ។</strong> កូអរដោនេទៅ OSRM។</li>
         <li><strong>កម្ពស់។</strong> រយៈទទឹង/រយៈបណ្តោយទៅ Open-Meteo។</li>
-        <li><strong>ក្រឡាផែនទី។</strong> សំណើក្រឡាទៅ OpenStreetMap, Google ឬ GitHub (Topo Cambodia) តាមស្រទាប់ដែលអ្នកជ្រើស។</li>
+        <li><strong>ក្រឡាផែនទី។</strong> សំណើក្រឡាទៅ OpenStreetMap, OpenTopoMap, Esri, NASA ឬ GitHub (Topo Cambodia) តាមស្រទាប់ដែលអ្នកជ្រើស។ GeoMapers មិនស្នើក្រឡាផែនទី Google ទេ។</li>
         <li><strong>នាំចូលពីអ៊ីនធឺណិត។</strong> GeoMap ទាញឯកសារពីអាសយដ្ឋានដែលអ្នកបើក។</li>
         <li><strong>សន្លឹកចែករំលែក។</strong> កម្មវិធីផ្សេងទទួលកូអរដោនេ និងអត្ថបទដែលអ្នកផ្ញើ។</li>
       </ul>
 
       <h2>៥. សិទ្ធិចូលប្រើ</h2>
-      <p>ទីតាំង (រួមទាំងផ្ទៃខាងក្រោយ) · កាមេរ៉ា · រូបថត/ឯកសារ · អ៊ីនធឺណិត · ការជូនដំណឹង និងសេវាទីតាំងផ្ទៃមុខ។ អ្នកអាចបដិសេធ ឬដកសិទ្ធិនៅក្នុងការកំណត់ Android។</p>
+      <p>ទីតាំង (ច្បាស់ និងប្រហែល ពេលមានការជូនដំណឹងផ្ទៃមុខ) · កាមេរ៉ា · រូបថត/ឯកសារ · អ៊ីនធឺណិត · ការជូនដំណឹង និងសេវាទីតាំងផ្ទៃមុខ។ អ្នកអាចបដិសេធ ឬដកសិទ្ធិនៅក្នុងការកំណត់ Android។</p>
 
       <h2>៦. ការរក្សាទុក និងរយៈពេល</h2>
       <p>
         ឯកសារផែនទី ផ្លូវ GPS ការកំណត់ និងគណនីក្នុងឧបករណ៍នៅលើទូរស័ព្ទ។
         Android Backup អាចរួមបញ្ចូលឯកសារកម្មវិធី។
-        សម័យទីតាំងផ្ទាល់មាននៅលើ jsonblob.com ពេលកំពុងចែករំលែក។
+        ពេលឈប់ចែករំលែក GeoMapers លុបទីតាំងចេញពី jsonblob.com។ បើគ្មានអ៊ីនធឺណិត ទីតាំងចុងក្រោយអាចនៅសល់ រហូតដល់អ្នកបើកកម្មវិធីម្ដងទៀតដោយមានអ៊ីនធឺណិត។
         កំណត់ត្រាចុះឈ្មោះដែលយើងទទួលត្រូវបានរក្សាដើម្បីគាំទ្រអ្នកប្រើ។
       </p>
 
